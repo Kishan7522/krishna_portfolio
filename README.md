@@ -2,7 +2,7 @@
 
 Welcome! This is your personal portfolio website. It shows off your engineering work with cool 3D models that people can spin around right in their browser.
 
-🌐 **Your Live Website:** [https://wrect.github.io/krishna_portfolio/](https://wrect.github.io/krishna_portfolio/)
+🌐 **Your Live Website:** [https://kishan7522.github.io/krishna_portfolio/](https://kishan7522.github.io/krishna_portfolio/)
 
 ---
 
@@ -181,7 +181,7 @@ git push
 ```
 > ☝️ This sends your changes to GitHub. The website will automatically rebuild itself in about 1-2 minutes!
 
-4. **Wait 1-2 minutes**, then refresh your website link: [https://wrect.github.io/krishna_portfolio/](https://wrect.github.io/krishna_portfolio/)
+4. **Wait 1-2 minutes**, then refresh your website link: [https://kishan7522.github.io/krishna_portfolio/](https://kishan7522.github.io/krishna_portfolio/)
 5. Your changes are live! 🎉🎉🎉
 
 ### ⚠️ If `git push` asks for a password:
