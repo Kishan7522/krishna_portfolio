@@ -1,0 +1,41 @@
+{
+  "title": "4-Stroke Engine",
+  "category": "Engine Assembly",
+  "industry": "Automotive / Mechanical",
+  "software": ["SolidWorks"],
+  "difficulty": "Advanced",
+  "description": "Detailed 3D CAD assembly of a 4-stroke internal combustion engine modeled in SolidWorks and exported for interactive browser inspection.",
+  "metrics": ["40,242 triangles", "1.92 MB", "Binary STL"],
+  "modelFile": "1.STL",
+  "image": "/projects/1/images/1_img.png",
+  "objectives": [
+    "Create an accurate 3D CAD assembly of a 4-stroke engine",
+    "Verify fit and alignment between internal engine components",
+    "Present the assembly interactively for easy inspection"
+  ],
+  "requirements": [
+    "Clean multi-part assembly geometry",
+    "Proper mechanical alignment and clearances",
+    "Web-ready binary STL export"
+  ],
+  "constraints": [
+    "Keep full geometric detail while remaining fast to view",
+    "Single-file binary STL format for browser compatibility"
+  ],
+  "solution": "Modeled and assembled the 4-stroke engine components in SolidWorks and exported the complete assembly as a binary STL file so viewers can freely rotate, pan, and zoom directly inside the browser.",
+  "challenges": [
+    "Maintaining accurate part alignment across the assembly",
+    "Balancing geometric smoothness with file size for web viewing"
+  ],
+  "lessonsLearned": [
+    "Binary STL keeps detailed CAD models much smaller than ASCII STL",
+    "Clean assembly mates simplify export and visual inspection"
+  ],
+  "commands": [
+    "3D Modeling",
+    "Assembly Design",
+    "Drafting",
+    "Binary STL Export"
+  ],
+  "subparts": []
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Differential Assembly",
+  "category": "Automotive Drivetrain",
+  "industry": "Automotive",
+  "software": ["SolidWorks"],
+  "difficulty": "Advanced",
+  "description": "High-detail 3D CAD model of an automotive differential assembly exported from SolidWorks for interactive 3D viewing.",
+  "metrics": ["148,404 triangles", "7.08 MB", "Binary STL"],
+  "modelFile": "2.STL",
+  "image": "/projects/2/images/2_img.png",
+  "objectives": [
+    "Model an automotive differential assembly in 3D CAD",
+    "Capture gear and housing geometry accurately",
+    "Enable full 360° interactive inspection"
+  ],
+  "requirements": [
+    "Detailed gear teeth and housing profiles",
+    "Accurate mating across drivetrain components",
+    "Interactive browser-ready STL export"
+  ],
+  "constraints": [
+    "High mesh detail required for clean curved gear surfaces",
+    "Preserve original CAD geometry without loss of detail"
+  ],
+  "solution": "Built the differential assembly with detailed gear and housing geometry in SolidWorks and exported it in binary STL format so every angle can be inspected directly in the interactive 3D viewer.",
+  "challenges": [
+    "Representing complex gear tooth geometry cleanly",
+    "Handling a larger multi-component assembly mesh smoothly"
+  ],
+  "lessonsLearned": [
+    "On-demand 3D loading keeps pages fast even for detailed assemblies",
+    "Careful gear modeling ensures crisp shading in WebGL viewers"
+  ],
+  "commands": [
+    "3D Modeling",
+    "Assembly Design",
+    "Gear Geometry",
+    "Binary STL Export"
+  ],
+  "subparts": []
+}

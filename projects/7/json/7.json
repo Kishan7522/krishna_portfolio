@@ -1,0 +1,40 @@
+{
+  "title": "Mahadev 3D Model",
+  "category": "3D Surface Modeling",
+  "industry": "Art / Concept CAD",
+  "software": ["SolidWorks"],
+  "difficulty": "Intermediate",
+  "description": "Creative 3D sculpted CAD model exported as a compact binary STL for smooth interactive 360° viewing in the browser.",
+  "metrics": ["22,705 triangles", "1.08 MB", "Binary STL"],
+  "modelFile": "7.STL",
+  "image": "/projects/7/images/7_img.png",
+  "objectives": [
+    "Create a detailed sculpted 3D CAD model",
+    "Preserve organic contours and crisp surface definition",
+    "Deliver a fast-loading interactive browser preview"
+  ],
+  "requirements": [
+    "Smooth organic surface transitions",
+    "Balanced silhouette from every viewing angle",
+    "Compact binary STL export"
+  ],
+  "constraints": [
+    "Keep file lightweight (~1 MB) for quick loading",
+    "Maintain clean detail across curved surfaces"
+  ],
+  "solution": "Created the Mahadev 3D model and exported it as a lightweight binary STL file so viewers can smoothly spin and inspect the sculpted contours directly in the browser.",
+  "challenges": [
+    "Capturing expressive organic forms with clean triangle flow",
+    "Ensuring crisp lighting contrast across subtle curves"
+  ],
+  "lessonsLearned": [
+    "Good lighting dramatically improves organic 3D model presentation",
+    "Compact STL meshes load almost instantaneously on mobile"
+  ],
+  "commands": [
+    "3D Modeling",
+    "Surfacing",
+    "Binary STL Export"
+  ],
+  "subparts": []
+}
