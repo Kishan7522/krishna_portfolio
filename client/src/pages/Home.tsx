@@ -10,17 +10,33 @@ import CommandPalette from "@/components/CommandPalette";
 import ScrollToTop from "@/components/ScrollToTop";
 import ScrollReveal from "@/components/ScrollReveal";
 import { motion, useScroll, useTransform } from "framer-motion";
+import { useEffect } from "react";
 
 export default function Home() {
   const { scrollY } = useScroll();
   const backgroundY = useTransform(scrollY, [0, 4000], [0, 400]);
+
+  useEffect(() => {
+    const hash = window.location.hash;
+    if (!hash) return;
+
+    const targetId = decodeURIComponent(hash.slice(1));
+    if (!targetId) return;
+
+    const timerId = window.setTimeout(() => {
+      const target = document.getElementById(targetId);
+      target?.scrollIntoView({ behavior: "smooth" });
+    }, 100);
+
+    return () => window.clearTimeout(timerId);
+  }, []);
 
   return (
     <div className="min-h-screen flex flex-col text-foreground relative">
       
       {/* Global Parallax Background Image */}
       <motion.div 
-        className="fixed -inset-[10%] animate-slow-pan z-0 pointer-events-none"
+        className="fixed -inset-[10%] animate-slow-pan z-0 pointer-events-none will-change-transform"
         style={{
           backgroundImage: `url('${import.meta.env.BASE_URL}manus-storage/hero-background_8c50bbdc.png')`,
           backgroundSize: "cover",

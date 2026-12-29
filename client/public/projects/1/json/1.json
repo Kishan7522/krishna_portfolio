@@ -1,64 +1,41 @@
 {
-  "title": "Welding Fixture Assembly",
-  "category": "Welding Fixture Design",
-  "industry": "Automotive Tier 1",
-  "software": [
-    "CATIA V5",
-    "SolidWorks"
-  ],
+  "title": "4-Stroke Engine",
+  "category": "Engine Assembly",
+  "industry": "Automotive / Mechanical",
+  "software": ["SolidWorks"],
   "difficulty": "Advanced",
-  "description": "Designed precision welding fixture for automotive body panel assembly with GD&T compliance and manufacturing coordination.",
-  "metrics": [
-    "8 weeks",
-    "3 iterations",
-    "Zero defects"
-  ],
+  "description": "Detailed 3D CAD assembly of a 4-stroke internal combustion engine modeled in SolidWorks and exported for interactive browser inspection.",
+  "metrics": ["40,242 triangles", "1.92 MB", "Binary STL"],
   "modelFile": "1.STL",
   "image": "/projects/1/images/1_img.png",
   "objectives": [
-    "Design high-precision welding fixture for chassis",
-    "Achieve GD&T compliance under 0.1mm",
-    "Optimize for fast loading/unloading"
+    "Create an accurate 3D CAD assembly of a 4-stroke engine",
+    "Verify fit and alignment between internal engine components",
+    "Present the assembly interactively for easy inspection"
   ],
   "requirements": [
-    "Must integrate with robotic welding arm",
-    "Pneumatic clamping system required",
-    "Cycle time under 45 seconds"
+    "Clean multi-part assembly geometry",
+    "Proper mechanical alignment and clearances",
+    "Web-ready binary STL export"
   ],
   "constraints": [
-    "Space limited to 2m x 2m cell",
-    "Max weight 500kg"
+    "Keep full geometric detail while remaining fast to view",
+    "Single-file binary STL format for browser compatibility"
   ],
-  "solution": "Developed a modular welding fixture using CATIA V5. Engineered custom locating pins and integrated pneumatic toggle clamps to ensure repeatable positioning. The structural frame was optimized using FEA to prevent thermal distortion during the welding process.",
+  "solution": "Modeled and assembled the 4-stroke engine components in SolidWorks and exported the complete assembly as a binary STL file so viewers can freely rotate, pan, and zoom directly inside the browser.",
   "challenges": [
-    "Thermal distortion of base plate",
-    "Clearance for robotic weld gun"
+    "Maintaining accurate part alignment across the assembly",
+    "Balancing geometric smoothness with file size for web viewing"
   ],
   "lessonsLearned": [
-    "Pre-heating base plates reduces warp",
-    "Optimized clamp sequencing saves 5s per cycle"
+    "Binary STL keeps detailed CAD models much smaller than ASCII STL",
+    "Clean assembly mates simplify export and visual inspection"
   ],
   "commands": [
-    "Part Design",
+    "3D Modeling",
     "Assembly Design",
-    "Kinematics",
-    "Drafting"
+    "Drafting",
+    "Binary STL Export"
   ],
-  "subparts": [
-    {
-      "id": "sub1",
-      "name": "Base Fixture Frame",
-      "modelFile": "1.1.STL"
-    },
-    {
-      "id": "sub2",
-      "name": "Pneumatic Clamping Unit",
-      "modelFile": "1.2.STL"
-    },
-    {
-      "id": "sub3",
-      "name": "Locating Pins Assembly",
-      "modelFile": "1.3.STL"
-    }
-  ]
+  "subparts": []
 }

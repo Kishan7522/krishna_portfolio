@@ -82,7 +82,7 @@ export default function About() {
                   { cat: "Design & Modeling", items: ["SolidWorks (Advanced)", "AutoCAD (Proficient)", "Siemens NX (Intermediate)", "Welding Fixture Design"] },
                   { cat: "Tooling & Development", items: ["Checking Gauge Design", "Press Tools (Blanking & Bending)", "Strip Layouts & Die-set", "New Tooling Development"] },
                   { cat: "Quality & Standards", items: ["GD&T Compliance", "PPAP & Control Plans", "Precision Measurement (Vernier/Micrometer)", "BOM & Technical Drafting"] },
-                  { cat: "Manufacturing", items: ["CNC & VMC Machine Operation", "Pipe Bending Process", "5S, Kaizen & Process Improvement", "Tool Room & Try-out Coordination"] }
+                  { cat: "Manufacturing", items: ["CNC & VMC Machine Operation", "Sheet Metal Forming", "5S, Kaizen & Process Improvement", "Tool Room & Try-out Coordination"] }
                 ].map((group) => (
                   <div key={group.cat}>
                     <h4 className="text-xs font-bold text-[#DC2626] uppercase tracking-wider mb-4 flex items-center gap-2">

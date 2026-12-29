@@ -2,51 +2,42 @@
   "about": {
     "philosophy": "Precision-first design thinking — every fixture, gauge, and drawing exists to eliminate ambiguity on the shop floor. I believe that exceptional engineering is about clarity, compliance, and craftsmanship.",
     "objective": "Grow into a senior/lead design role driving new tooling development and DFM strategy for automotive manufacturing. I'm passionate about mentoring junior engineers and building high-performing design teams.",
-    "background": "4+ years of experience in CAD-based product design, welding fixture and checking gauge development, and quality engineering across Tier 1 automotive manufacturing (Usaka Engineers, Jayem Auto Industries, Tenneco Automotive)."
+    "background": "Mechanical Design Engineer with 2+ years of experience in CAD-based product design, fixture and gauge development, and quality engineering in automotive Tier 1 manufacturing (Usaka Engineers, Sona BLW Precision Forging India Ltd.). Proficient in SolidWorks and AutoCAD for 3D modeling and 2D drawing creation, with hands-on expertise in GD&T, PPAP, Control Plans, 5S, and Kaizen."
   },
   "experience": [
     {
       "id": 1,
-      "title": "Design Engineer",
+      "title": "Jr. Design Engineer",
       "company": "Usaka Engineers",
-      "period": "March 2025 – Present",
+      "period": "Feb 2026 – Present",
       "location": "Faridabad, Haryana",
       "achievements": [
-        "Developing 3D CAD models and 2D drawings in SolidWorks, AutoCAD, and CATIA V5 per client specs",
-        "Designing welding fixtures and checking gauges compliant with GD&T standards",
-        "Coordinating with tool room during fixture/gauge manufacturing and try-out",
-        "Resolving production and inspection issues via design changes",
-        "Maintaining design files, revision history, and BOMs for full traceability"
+        "Develop 3D CAD models and 2D drawings using SolidWorks & AutoCAD per client specifications",
+        "Design welding fixtures and checking gauges compliant with component drawings and GD&T standards",
+        "Coordinate with tool room during fixture and gauge manufacturing and try-out phases",
+        "Implement design changes to resolve production and inspection issues",
+        "Designed and developed Sheet Metal Bending Tools for accurate and repeatable forming operations",
+        "Worked on Blanking Tool design, including strip layout, punch, die, and die-set",
+        "Optimized tool design for production, quality, and tool life",
+        "Maintain organized design files, revision history, and BOMs for full project traceability",
+        "Developed Blanking and Bending Press Tools using SolidWorks with progressive die strip layouts",
+        "Prepared Bill of Materials (BOM) and manufacturing documentation"
       ],
-      "technologies": ["SolidWorks", "AutoCAD", "CATIA V5", "GD&T", "PPAP"]
+      "technologies": ["SolidWorks", "AutoCAD", "Welding Fixtures", "Checking Gauges", "Bending Tools", "Blanking Tools", "GD&T", "PPAP", "BOM"]
     },
     {
       "id": 2,
-      "title": "Design Engineer",
-      "company": "Jayem Auto Industries Pvt. Ltd.",
-      "period": "July 2022 – March 2025",
-      "location": "Faridabad, Haryana",
+      "title": "Machine Operator (Trainee)",
+      "company": "Sona BLW Precision Forging India Ltd.",
+      "period": "March 2023 – Sep 2024 (1 Yr 7 Mos)",
+      "location": "Manesar, Gurugram",
       "achievements": [
-        "Designed pipeline and hose assembly components (SolidWorks, AutoCAD) to GD&T-compliant accuracy",
-        "Led new tooling development from concept to production",
-        "Created/updated 2D drawings and BOMs for new and revised product variants",
-        "Drove 5S, Kaizen, and quality improvement initiatives on the shop floor",
-        "Collaborated cross-functionally for design feasibility review and approval"
+        "CNC & VMC Machine Operator with knowledge of machine setup, measuring instruments, and production processes",
+        "Operated CNC and VMC machines for precision machining of production components",
+        "Performed machine setup, job changeovers, and tool offset corrections",
+        "Hands-on experience with measuring instruments including Vernier, Micrometer, Height Gauge, Feeler Gauge, and Dial Gauge"
       ],
-      "technologies": ["SolidWorks", "AutoCAD", "GD&T", "5S", "Kaizen"]
-    },
-    {
-      "id": 3,
-      "title": "Design Engineer Trainee",
-      "company": "Tenneco Automotive India Pvt. Ltd.",
-      "period": "July 2021 – July 2022",
-      "location": "Faridabad, Haryana",
-      "achievements": [
-        "Trained at a U.S.-based Tier 1 automotive supplier (Clean Air, Powertrain, DRIV divisions)",
-        "Used Vernier calipers, micrometers, and height gauges for dimensional inspection",
-        "Applied root cause analysis to reduce in-house failures and improve throughput"
-      ],
-      "technologies": ["Dimensional Inspection", "RCA", "Quality Control"]
+      "technologies": ["CNC Machine", "VMC Machine", "Precision Machining", "Vernier/Micrometer", "Tool Offset", "5S & Kaizen"]
     }
   ]
 }

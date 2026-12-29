@@ -1,5 +1,24 @@
+import type { MouseEvent } from "react";
+import { useLocation } from "wouter";
+
 export default function Footer() {
+  const [location, navigate] = useLocation();
   const currentYear = new Date().getFullYear();
+
+  const handleNavClick = (
+    e: MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    e.preventDefault();
+    if (location === "/") {
+      document.getElementById(href.slice(1))?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      navigate("/");
+      window.setTimeout(() => {
+        document.getElementById(href.slice(1))?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    }
+  };
 
   return (
     <footer className="bg-card border-t border-border">
@@ -36,6 +55,7 @@ export default function Footer() {
                 <li key={link.label}>
                   <a
                     href={link.href}
+                    onClick={(e) => handleNavClick(e, link.href)}
                     className="text-sm text-foreground/60 hover:text-[#DC2626] transition-colors"
                   >
                     {link.label}

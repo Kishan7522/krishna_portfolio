@@ -1,47 +1,41 @@
 {
-  "title": "Checking Gauge Development",
-  "category": "Gauge Design",
-  "industry": "Automotive Tier 1",
-  "software": [
-    "AutoCAD",
-    "CATIA V5"
-  ],
+  "title": "Differential Assembly",
+  "category": "Automotive Drivetrain",
+  "industry": "Automotive",
+  "software": ["SolidWorks"],
   "difficulty": "Advanced",
-  "description": "Developed comprehensive checking gauge system for dimensional verification with full BOM and assembly documentation.",
-  "metrics": [
-    "12 weeks",
-    "5 revisions",
-    "100% accuracy"
-  ],
+  "description": "High-detail 3D CAD model of an automotive differential assembly exported from SolidWorks for interactive 3D viewing.",
+  "metrics": ["148,404 triangles", "7.08 MB", "Binary STL"],
   "modelFile": "2.STL",
   "image": "/projects/2/images/2_img.png",
   "objectives": [
-    "Design CMM holding fixture",
-    "Verify hole locations and surface profile",
-    "100% inspection capability"
+    "Model an automotive differential assembly in 3D CAD",
+    "Capture gear and housing geometry accurately",
+    "Enable full 360° interactive inspection"
   ],
   "requirements": [
-    "Anodized aluminum base",
-    "Go/No-Go pin integration",
-    "Dial indicator mounts"
+    "Detailed gear teeth and housing profiles",
+    "Accurate mating across drivetrain components",
+    "Interactive browser-ready STL export"
   ],
   "constraints": [
-    "Tolerance ±0.01mm",
-    "Ergonomic lifting handles required"
+    "High mesh detail required for clean curved gear surfaces",
+    "Preserve original CAD geometry without loss of detail"
   ],
-  "solution": "Engineered a high-precision checking gauge with a robust aluminum base plate. Integrated custom Delrin rests to prevent part scratching and utilized precise go/no-go pins for instant hole verification on the assembly line.",
+  "solution": "Built the differential assembly with detailed gear and housing geometry in SolidWorks and exported it in binary STL format so every angle can be inspected directly in the interactive 3D viewer.",
   "challenges": [
-    "Stack-up tolerance in base assembly",
-    "Complex surface profile matching"
+    "Representing complex gear tooth geometry cleanly",
+    "Handling a larger multi-component assembly mesh smoothly"
   ],
   "lessonsLearned": [
-    "Using standard gauge components reduces cost by 20%",
-    "CMM verification of the gauge itself is critical"
+    "On-demand 3D loading keeps pages fast even for detailed assemblies",
+    "Careful gear modeling ensures crisp shading in WebGL viewers"
   ],
   "commands": [
-    "Surface Design",
-    "Generative Shape Design",
-    "BOM Generation"
+    "3D Modeling",
+    "Assembly Design",
+    "Gear Geometry",
+    "Binary STL Export"
   ],
   "subparts": []
 }

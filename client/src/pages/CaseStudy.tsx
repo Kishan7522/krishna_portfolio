@@ -1,5 +1,5 @@
-import { ArrowLeft, Download, Maximize2, RotateCcw, Zap, Layers, Box } from "lucide-react";
-import { useLocation } from "wouter";
+import { ArrowLeft, Zap, Layers, Box } from "lucide-react";
+import { useLocation, useRoute } from "wouter";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { useState, useEffect, lazy, Suspense, Component, ReactNode } from "react";
@@ -63,19 +63,40 @@ interface CaseStudyData {
 }
 
 export default function CaseStudy() {
-  const [location, navigate] = useLocation();
-  const caseStudyId = parseInt(location.split("/").pop() || "1");
+  const [, navigate] = useLocation();
+  const [match, params] = useRoute("/case-study/:id");
+  const caseStudyId = match && params?.id ? parseInt(params.id, 10) : NaN;
   const [caseStudy, setCaseStudy] = useState<CaseStudyData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
-  
+
   const [activeModel, setActiveModel] = useState<string | null>(null);
   const [showSubparts, setShowSubparts] = useState(false);
 
   useEffect(() => {
+    window.scrollTo(0, 0);
+    setLoading(true);
+    setError(false);
+    setCaseStudy(null);
+    setShowSubparts(false);
+    setActiveModel(null);
+
+    if (!Number.isInteger(caseStudyId) || caseStudyId < 1) {
+      setError(true);
+      setLoading(false);
+      return;
+    }
+
+    const controller = new AbortController();
+    let cancelled = false;
+
     const fetchCaseStudy = async () => {
       try {
-        const res = await fetch(`${import.meta.env.BASE_URL}projects/${caseStudyId}/json/${caseStudyId}.json`);
+        const res = await fetch(
+          `${import.meta.env.BASE_URL}projects/${caseStudyId}/json/${caseStudyId}.json`,
+          { signal: controller.signal }
+        );
+        if (cancelled) return;
         if (!res.ok) {
           setError(true);
           return;
@@ -89,16 +110,27 @@ export default function CaseStudy() {
         }
 
         const data = await res.json();
+        if (cancelled) return;
         setCaseStudy({ ...data, id: caseStudyId });
         setActiveModel(data.modelFile || null);
-      } catch (err) {
+      } catch (err: unknown) {
+        if (cancelled || (err instanceof Error && err.name === "AbortError")) {
+          return;
+        }
         console.error("Error loading case study JSON:", err);
         setError(true);
       } finally {
-        setLoading(false);
+        if (!cancelled) {
+          setLoading(false);
+        }
       }
     };
     fetchCaseStudy();
+
+    return () => {
+      cancelled = true;
+      controller.abort();
+    };
   }, [caseStudyId]);
 
   const handleToggleSubparts = () => {
@@ -190,14 +222,16 @@ export default function CaseStudy() {
                     {caseStudy.difficulty}
                   </p>
                 </div>
-                <div>
-                  <p className="text-xs font-semibold text-foreground/60 uppercase">
-                    Duration
-                  </p>
-                  <p className="text-foreground font-semibold">
-                    {caseStudy.metrics[0]}
-                  </p>
-                </div>
+                {caseStudy.metrics?.[0] && (
+                  <div>
+                    <p className="text-xs font-semibold text-foreground/60 uppercase">
+                      Model Info
+                    </p>
+                    <p className="text-foreground font-semibold">
+                      {caseStudy.metrics[0]}
+                    </p>
+                  </div>
+                )}
               </div>
             </div>
           </div>
@@ -219,7 +253,7 @@ export default function CaseStudy() {
                           <img
                             src={caseStudy.image.startsWith('/') ? `${import.meta.env.BASE_URL}${caseStudy.image.slice(1)}` : caseStudy.image}
                             alt={caseStudy.title}
-                            className="w-full h-full object-cover mix-blend-multiply"
+                            className="w-full h-full object-contain p-4"
                           />
                         ) : (
                           <div className="text-center space-y-4">
@@ -241,7 +275,7 @@ export default function CaseStudy() {
                     <img
                       src={caseStudy.image.startsWith('/') ? `${import.meta.env.BASE_URL}${caseStudy.image.slice(1)}` : caseStudy.image}
                       alt={caseStudy.title}
-                      className="w-full h-full object-cover mix-blend-multiply"
+                      className="w-full h-full object-contain p-4"
                     />
                   ) : (
                     <div className="text-center space-y-4">
@@ -470,7 +504,11 @@ export default function CaseStudy() {
               Let's connect and discuss how my precision engineering workflows can optimize your manufacturing process.
             </p>
             <a
-              href="/#contact"
+              href={`${import.meta.env.BASE_URL}#contact`}
+              onClick={(e) => {
+                e.preventDefault();
+                navigate("/#contact");
+              }}
               className="inline-flex items-center gap-2 bg-[#DC2626] text-white font-bold px-8 py-4 rounded-xl hover:bg-[#B91C1C] transition-colors duration-200 shadow-xl hover:shadow-2xl hover:-translate-y-1 transform"
             >
               Let's Discuss Your Project

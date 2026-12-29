@@ -1,47 +1,41 @@
 {
-  "title": "Pipeline Assembly Component",
-  "category": "Product Design",
-  "industry": "Automotive Tier 1",
-  "software": [
-    "SolidWorks",
-    "AutoCAD"
-  ],
-  "difficulty": "Intermediate",
-  "description": "Designed pipeline and hose assembly components to GD&T-compliant accuracy with parametric modeling.",
-  "metrics": [
-    "6 weeks",
-    "2 iterations",
-    "Production ready"
-  ],
+  "title": "Bicycle Assembly",
+  "category": "Mechanical Assembly",
+  "industry": "Consumer / Mobility",
+  "software": ["SolidWorks"],
+  "difficulty": "Advanced",
+  "description": "Complete high-detail 3D CAD bicycle assembly featuring frame, wheels, and drivetrain components for interactive browser viewing.",
+  "metrics": ["408,126 triangles", "19.46 MB", "Binary STL"],
   "modelFile": "3.STL",
   "image": "/projects/3/images/3_img.png",
   "objectives": [
-    "Route hydraulic lines through tight engine bay",
-    "Ensure zero-interference with moving parts",
-    "Design parametric mounting brackets"
+    "Create a complete multi-part bicycle assembly in 3D CAD",
+    "Bring together frame, wheel, and mechanical sub-assemblies",
+    "Showcase fine surface detail in an interactive viewer"
   ],
   "requirements": [
-    "Vibration damping mounts",
-    "Minimum bend radius compliance",
-    "High-pressure fittings"
+    "Full-assembly geometric accuracy",
+    "Detailed curved tubes and rotating parts",
+    "Browser-compatible binary STL export"
   ],
   "constraints": [
-    "High temperature zone",
-    "Strict weight limits"
+    "Large polygon count due to complete high-detail assembly",
+    "Original quality preserved untouched for accurate viewing"
   ],
-  "solution": "Designed complex 3D pipe routing using SolidWorks. Created custom parametric brackets that adapt to different engine configurations. Ran interference detection across all suspension travel states.",
+  "solution": "Assembled the complete bicycle geometry in SolidWorks and exported it as a binary STL. The website loads this model only when the project page is opened, keeping the homepage instant while preserving full detail.",
   "challenges": [
-    "Routing through dynamically changing clearances",
-    "Optimizing bend radii for manufacturing"
+    "Coordinating a very large multi-part assembly",
+    "Displaying 400K+ triangles smoothly in a web browser"
   ],
   "lessonsLearned": [
-    "Flexible hoses are better for high-vibration zones",
-    "Parametric brackets save hours on design revisions"
+    "Progress indicators greatly improve loading large 3D files",
+    "Turning off unnecessary shadows keeps complex meshes responsive"
   ],
   "commands": [
-    "Tubing Design",
-    "Interference Check",
-    "Parametric Modeling"
+    "3D Modeling",
+    "Surfacing",
+    "Assembly Design",
+    "Binary STL Export"
   ],
   "subparts": []
 }

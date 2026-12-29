@@ -1,4 +1,4 @@
-import { Linkedin, Github, Mail, ChevronDown } from "lucide-react";
+import { Linkedin, Mail, ChevronDown } from "lucide-react";
 import { useEffect, useState } from "react";
 
 export default function Hero() {
@@ -9,29 +9,39 @@ export default function Hero() {
   });
 
   useEffect(() => {
-    // Animate counter numbers on mount
-    const intervals = [
-      setInterval(() => {
-        setDisplayStats((prev) => ({
-          ...prev,
-          years: Math.min(prev.years + 1, 4),
-        }));
-      }, 100),
-      setInterval(() => {
-        setDisplayStats((prev) => ({
-          ...prev,
-          companies: Math.min(prev.companies + 1, 3),
-        }));
-      }, 150),
-      setInterval(() => {
-        setDisplayStats((prev) => ({
-          ...prev,
-          projects: Math.min(prev.projects + 1, 50),
-        }));
-      }, 30),
-    ];
+    // Animate counter numbers on mount and clear each interval once it reaches its target
+    const targets = { years: 2, companies: 2, projects: 50 };
+    const counts = { years: 0, companies: 0, projects: 0 };
 
-    return () => intervals.forEach(clearInterval);
+    const yearsInterval = setInterval(() => {
+      counts.years += 1;
+      setDisplayStats((prev) => ({ ...prev, years: counts.years }));
+      if (counts.years >= targets.years) {
+        clearInterval(yearsInterval);
+      }
+    }, 100);
+
+    const companiesInterval = setInterval(() => {
+      counts.companies += 1;
+      setDisplayStats((prev) => ({ ...prev, companies: counts.companies }));
+      if (counts.companies >= targets.companies) {
+        clearInterval(companiesInterval);
+      }
+    }, 150);
+
+    const projectsInterval = setInterval(() => {
+      counts.projects += 1;
+      setDisplayStats((prev) => ({ ...prev, projects: counts.projects }));
+      if (counts.projects >= targets.projects) {
+        clearInterval(projectsInterval);
+      }
+    }, 30);
+
+    return () => {
+      clearInterval(yearsInterval);
+      clearInterval(companiesInterval);
+      clearInterval(projectsInterval);
+    };
   }, []);
 
   return (
@@ -56,7 +66,7 @@ export default function Hero() {
             {/* Stats Card */}
             <div className="mt-4 sm:mt-6 bg-card/30 backdrop-blur-xl border border-border/30 rounded-2xl p-4 sm:p-6 flex items-center justify-between max-w-xl mx-auto lg:mx-0 shadow-xl">
               <div className="text-center px-2 sm:px-4">
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#DC2626]">4+</h3>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#DC2626]">{displayStats.years}+</h3>
                 <p className="text-[10px] sm:text-xs text-foreground/60 mt-1 font-medium">Years Exp.</p>
               </div>
               <div className="w-px h-10 sm:h-12 bg-border/50"></div>
@@ -66,7 +76,7 @@ export default function Hero() {
               </div>
               <div className="w-px h-10 sm:h-12 bg-border/50"></div>
               <div className="text-center px-2 sm:px-4">
-                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#DC2626]">3+</h3>
+                <h3 className="text-xl sm:text-2xl md:text-3xl font-bold text-[#DC2626]">{displayStats.companies}</h3>
                 <p className="text-[10px] sm:text-xs text-foreground/60 mt-1 font-medium">Companies</p>
               </div>
             </div>

@@ -1,0 +1,41 @@
+{
+  "title": "Drone 1",
+  "category": "Aerospace / UAV Design",
+  "industry": "Robotics / Drones",
+  "software": ["SolidWorks"],
+  "difficulty": "Advanced",
+  "description": "3D CAD model of a multi-rotor drone assembly featuring frame geometry and mounted components for interactive browser inspection.",
+  "metrics": ["132,240 triangles", "6.31 MB", "Binary STL"],
+  "modelFile": "4.STL",
+  "image": "/projects/4/images/4_img.png",
+  "objectives": [
+    "Design a clean multi-rotor drone assembly in 3D CAD",
+    "Balance frame geometry with clean arm and mount alignment",
+    "Export the model for smooth 360° interactive preview"
+  ],
+  "requirements": [
+    "Symmetric frame and arm geometry",
+    "Detailed surface modeling on body shell",
+    "Web-ready binary STL format"
+  ],
+  "constraints": [
+    "Maintain full geometric detail across curved body surfaces",
+    "Keep single-file STL export for instant viewer loading"
+  ],
+  "solution": "Modeled the drone assembly in SolidWorks with symmetric structural geometry and exported the complete model in binary STL format so every angle can be explored directly in the browser.",
+  "challenges": [
+    "Blending curved body profiles cleanly into structural arms",
+    "Exporting detailed multi-surface geometry without gaps"
+  ],
+  "lessonsLearned": [
+    "Symmetric reference planes speed up UAV frame design",
+    "Binary STL preserves crisp curvature for interactive inspection"
+  ],
+  "commands": [
+    "3D Modeling",
+    "Surfacing",
+    "Assembly Design",
+    "Binary STL Export"
+  ],
+  "subparts": []
+}

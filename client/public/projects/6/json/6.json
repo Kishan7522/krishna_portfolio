@@ -1,0 +1,41 @@
+{
+  "title": "Transformer",
+  "category": "Electrical / Mechanical CAD",
+  "industry": "Power / Industrial",
+  "software": ["SolidWorks"],
+  "difficulty": "Intermediate",
+  "description": "3D CAD model of an industrial transformer assembly exported as a lightweight binary STL for fast interactive inspection.",
+  "metrics": ["17,688 triangles", "0.84 MB", "Binary STL"],
+  "modelFile": "6.STL",
+  "image": "/projects/6/images/6_img.png",
+  "objectives": [
+    "Model an industrial transformer assembly in 3D CAD",
+    "Capture clean housing, core, and terminal geometry",
+    "Export a fast-loading interactive model for web viewing"
+  ],
+  "requirements": [
+    "Accurate external housing and cooling geometry",
+    "Lightweight binary STL suitable for mobile devices",
+    "Clean normals for realistic metallic shading"
+  ],
+  "constraints": [
+    "Compact file size with clear visual detail",
+    "Single-file export for reliable browser display"
+  ],
+  "solution": "Designed the transformer assembly in SolidWorks and exported it as a compact binary STL file (under 1 MB), enabling instant 360° viewing on both desktop and mobile browsers.",
+  "challenges": [
+    "Keeping repetitive cooling and housing features crisp",
+    "Maintaining low triangle count without losing shape clarity"
+  ],
+  "lessonsLearned": [
+    "Clean prismatic geometry produces ultra-fast web 3D models",
+    "Proper lighting highlights industrial silhouettes effectively"
+  ],
+  "commands": [
+    "3D Modeling",
+    "Assembly Design",
+    "Drafting",
+    "Binary STL Export"
+  ],
+  "subparts": []
+}

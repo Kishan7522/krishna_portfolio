@@ -1,9 +1,11 @@
 import { useTheme } from "@/contexts/ThemeContext";
 import { Menu, Moon, Sun, X } from "lucide-react";
-import { useState, useEffect } from "react";
+import { useState, useEffect, type MouseEvent } from "react";
+import { useLocation } from "wouter";
 
 export default function Header() {
   const { theme, toggleTheme } = useTheme();
+  const [location, navigate] = useLocation();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
@@ -27,6 +29,35 @@ export default function Header() {
     { label: "Contact", href: "#contact" },
   ];
 
+  const handleNavClick = (
+    e: MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    e.preventDefault();
+    setMobileMenuOpen(false);
+
+    if (location === "/") {
+      document.getElementById(href.slice(1))?.scrollIntoView({ behavior: "smooth" });
+    } else {
+      navigate("/");
+      window.setTimeout(() => {
+        document.getElementById(href.slice(1))?.scrollIntoView({ behavior: "smooth" });
+      }, 100);
+    }
+  };
+
+  const handleLogoClick = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    if (location !== "/") {
+      navigate("/");
+      window.setTimeout(() => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }, 50);
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
+
   return (
     <header className={`fixed top-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-background/95 backdrop-blur-sm border-b border-border shadow-sm py-0' : 'bg-transparent border-transparent py-4'}`}>
       <div className="container flex items-center justify-between h-16">
@@ -34,10 +65,7 @@ export default function Header() {
         <div className={`overflow-hidden transition-all duration-500 ease-in-out ${scrolled ? 'opacity-100 max-w-xs translate-y-0' : 'opacity-0 max-w-0 -translate-y-8 pointer-events-none'}`}>
           <a 
             href="#"
-            onClick={(e) => {
-              e.preventDefault();
-              window.scrollTo({ top: 0, behavior: 'smooth' });
-            }}
+            onClick={handleLogoClick}
             className="flex items-center gap-2 hover:opacity-80 transition-opacity cursor-pointer whitespace-nowrap"
           >
             <img
@@ -57,6 +85,7 @@ export default function Header() {
             <a
               key={item.label}
               href={item.href}
+              onClick={(e) => handleNavClick(e, item.href)}
               className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors"
             >
               {item.label}
@@ -102,7 +131,7 @@ export default function Header() {
                 key={item.label}
                 href={item.href}
                 className="text-sm font-medium text-foreground/70 hover:text-foreground transition-colors"
-                onClick={() => setMobileMenuOpen(false)}
+                onClick={(e) => handleNavClick(e, item.href)}
               >
                 {item.label}
               </a>

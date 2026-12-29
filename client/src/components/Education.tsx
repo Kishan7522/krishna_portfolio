@@ -1,4 +1,4 @@
-import { Award, BookOpen, Download } from "lucide-react";
+import { Award, BookOpen } from "lucide-react";
 
 const education = [
   {

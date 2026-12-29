@@ -1,0 +1,41 @@
+{
+  "title": "Drone 2",
+  "category": "Aerospace / UAV Design",
+  "industry": "Robotics / Drones",
+  "software": ["SolidWorks"],
+  "difficulty": "Advanced",
+  "description": "Second 3D CAD drone concept featuring detailed frame and body assembly geometry exported for interactive browser viewing.",
+  "metrics": ["144,444 triangles", "6.89 MB", "Binary STL"],
+  "modelFile": "5.STL",
+  "image": "/projects/5/images/5_img.png",
+  "objectives": [
+    "Develop an alternate 3D CAD drone assembly design",
+    "Refine body geometry and component placement",
+    "Showcase the full model interactively in the browser"
+  ],
+  "requirements": [
+    "Detailed multi-part drone geometry",
+    "Smooth exterior surfaces and balanced layout",
+    "Browser-compatible binary STL export"
+  ],
+  "constraints": [
+    "Preserve original high-detail geometry untouched",
+    "Reliable export suitable for interactive WebGL rendering"
+  ],
+  "solution": "Created the second drone concept in SolidWorks and exported it as a binary STL file, ready for full rotation, zoom, and pan inspection right inside the portfolio.",
+  "challenges": [
+    "Managing fine detail across a multi-part UAV assembly",
+    "Maintaining clean proportions across frame and shell"
+  ],
+  "lessonsLearned": [
+    "Iterative concept modeling highlights layout improvements quickly",
+    "On-demand model loading keeps the portfolio fast on any device"
+  ],
+  "commands": [
+    "3D Modeling",
+    "Surfacing",
+    "Assembly Design",
+    "Binary STL Export"
+  ],
+  "subparts": []
+}
